@@ -16,6 +16,10 @@
 
 # jaspEsci (development version)
 
+## Fixed
+- Disambiguate event-count translation captions from model terms in other modules, so translation propagation cannot assign the wrong statistical meaning.
+
+
 
 
 ---

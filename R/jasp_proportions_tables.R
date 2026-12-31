@@ -84,7 +84,7 @@ jasp_poverview_prep <- function(jaspResults, options, ready, estimate = NULL, le
 
   overviewTable$addColumnInfo(
     name = "cases",
-    title = gettext("Cases"),
+    title = gettext("Cases with the outcome"),
     type = "integer"
   )
 
