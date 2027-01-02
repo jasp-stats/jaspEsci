@@ -170,7 +170,7 @@ jasp_meta_raw_data_prep <- function(jaspResults, options, ready, estimate = NULL
   if (options$show_details & effect_size %in% c("proportion")) {
     overviewTable$addColumnInfo(
       name = "cases",
-      title = gettext("Cases"),
+      title = gettext("Cases with the outcome"),
       type = "integer"
     )
 
